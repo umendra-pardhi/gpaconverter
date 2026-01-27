@@ -7,8 +7,11 @@ import Footer from './components/Footer';
 import CGPAToPercent from './components/CgpaToPercent';
 import About from './components/About';
 import GradeToSgpa from './components/GradeToSgpa';
-import SgpaToCgpa from './components/SgpaToCgpa';
+// import SgpaToCgpa from './components/SgpaToCgpa';
 import CGPACalculator from './components/CgpaCalculator';
+import Notification from './components/Notification';
+import Help from './components/Help';
+import HelpGradeToSgpa from './components/help/HelpGradeToSgpa';
 
 function App() {
   return (
@@ -58,6 +61,22 @@ const router=createBrowserRouter([
       <Header/>
    <CGPACalculator/>
    <Footer/>
+    </>
+  },
+  {
+    path:'/help',
+    element:<>
+      <Header/>
+   <Help/>
+   <Footer/>
+    </>
+  },
+  {
+    path:'/help/grade-to-sgpa',
+    element:<>
+    <Header/>
+<HelpGradeToSgpa/>
+    <Footer/>
     </>
   }
 ])
